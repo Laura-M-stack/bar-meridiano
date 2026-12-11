@@ -11,12 +11,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^5.15.0"
+    "astro": "^7.5.0"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.4",
+    "@astrojs/check": "^0.9.12",
     "typescript": "^5.9.3",
-    "vite": "^6.4.6",
+    "vite": "^8.4.1",
     "vitest": "^5.1.2"
   }
 }
